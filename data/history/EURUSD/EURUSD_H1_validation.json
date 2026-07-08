@@ -1,0 +1,20 @@
+{
+  "symbol": "EURUSD",
+  "timeframe": "H1",
+  "total_rows": 27728,
+  "missing_candles": 8129,
+  "duplicates_removed": 0,
+  "weekend_gaps_filled": 0,
+  "broker_gaps_detected": 0,
+  "corrupted_rows": 0,
+  "timezone_fixed": false,
+  "data_hash": "0bcf9a27f4d1",
+  "start_date": "2022-01-20 09:00:00+00:00",
+  "end_date": "2026-07-08 06:00:00+00:00",
+  "duration_days": 1629.875,
+  "issues": [
+    "Missing ~8129 candles (expected ~35857)"
+  ],
+  "repairs": [],
+  "passed": false
+}

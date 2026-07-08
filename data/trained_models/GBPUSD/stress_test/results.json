@@ -1,0 +1,37 @@
+{
+  "monte_carlo": {
+    "n_simulations": 1000,
+    "mean_final_balance": 10125.27,
+    "std_final_balance": 548.73,
+    "pnl_5pct": -762.05,
+    "pnl_95pct": 1049.41,
+    "prob_profitable": 59.0,
+    "max_dd_95pct": 10.9,
+    "max_dd_mean": 6.2
+  },
+  "spread_stress": {
+    "normal_pnl": 104.4,
+    "2x_spread_pnl": 52.2,
+    "5x_spread_pnl": 0.0,
+    "survives_2x": "True",
+    "survives_5x": "False"
+  },
+  "slippage_stress": {
+    "1pip": {
+      "pnl": 103.36,
+      "survives": "True"
+    },
+    "2pip": {
+      "pnl": 101.27,
+      "survives": "True"
+    },
+    "5pip": {
+      "pnl": 93.96,
+      "survives": "True"
+    },
+    "10pip": {
+      "pnl": 78.3,
+      "survives": "True"
+    }
+  }
+}

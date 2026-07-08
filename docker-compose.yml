@@ -1,0 +1,69 @@
+# ═══════════════════════════════════════════════════════════════
+# docker-compose.yml — Forex AI Trading System
+# ═══════════════════════════════════════════════════════════════
+# Usage:
+#   docker-compose up -d              # start trading bot
+#   docker-compose logs -f            # tail logs
+#   docker-compose down               # stop
+#
+# Prerequisites:
+#   1. Copy .env.example to .env and fill in values
+#   2. Set DASHBOARD_PASSWORD, TELEGRAM_BOT_TOKEN, ALLOWED_USER_IDS
+#   3. Set EXECUTION_MODE=paper for demo, mt5_demo for live MT5
+# ═══════════════════════════════════════════════════════════════
+
+version: "3.8"
+
+services:
+  trader:
+    build: .
+    container_name: forex-ai-trader
+    restart: unless-stopped
+    env_file: .env
+    volumes:
+      # Persistent state (survives container restarts)
+      - ./state:/app/state
+      - ./memory:/app/memory
+      - ./logs:/app/logs
+      # MT5 data cache
+      - ./data/backtest_cache:/app/data/backtest_cache
+    ports:
+      - "8501:8501"   # Streamlit dashboard
+    environment:
+      - EXECUTION_MODE=${EXECUTION_MODE:-paper}
+      - TEST_MODE=${TEST_MODE:-false}
+      - LOG_LEVEL=${LOG_LEVEL:-INFO}
+    healthcheck:
+      test: ["CMD", "python", "-c", "import sys; sys.path.insert(0,'.'); from config import Config; exit(0 if not Config.TEST_MODE else 1)"]
+      interval: 60s
+      timeout: 10s
+      retries: 3
+    logging:
+      driver: json-file
+      options:
+        max-size: "50m"
+        max-file: "5"
+
+  # Prometheus metrics (optional — uncomment to enable)
+  # prometheus:
+  #   image: prom/prometheus:latest
+  #   container_name: forex-prometheus
+  #   restart: unless-stopped
+  #   ports:
+  #     - "9090:9090"
+  #   volumes:
+  #     - ./monitoring/prometheus.yml:/etc/prometheus/prometheus.yml
+  #   depends_on:
+  #     - trader
+
+  # Grafana dashboard (optional)
+  # grafana:
+  #   image: grafana/grafana:latest
+  #   container_name: forex-grafana
+  #   restart: unless-stopped
+  #   ports:
+  #     - "3000:3000"
+  #   environment:
+  #     - GF_SECURITY_ADMIN_PASSWORD=${GRAFANA_PASSWORD:-admin}
+  #   depends_on:
+  #     - prometheus

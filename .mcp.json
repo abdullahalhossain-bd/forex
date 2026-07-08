@@ -1,0 +1,22 @@
+{
+  "mcpServers": {
+    "forex-ai-docs": {
+      "command": "python",
+      "args": ["-m", "scripts.mcp_docs_server"],
+      "env": {},
+      "disabled": false,
+      "alwaysAllow": []
+    },
+    "forex-ai-journal": {
+      "command": "python",
+      "args": ["-m", "scripts.mcp_journal_server"],
+      "env": {},
+      "disabled": false,
+      "alwaysAllow": [
+        "journal_status",
+        "journal_show",
+        "journal_reject"
+      ]
+    }
+  }
+}

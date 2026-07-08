@@ -1,0 +1,136 @@
+{
+  "models": {
+    "EURUSD_15m_xgboost": {
+      "pair": "EURUSD",
+      "timeframe": "15m",
+      "model_type": "xgboost",
+      "versions": [
+        {
+          "version": "v1",
+          "saved_at": "2026-07-07T15:30:27+00:00",
+          "metrics": {
+            "accuracy": 0.986,
+            "n_samples": 500,
+            "n_features": 20,
+            "seeded": true,
+            "note": "Synthetic seed \u2014 replace with trained model after real data"
+          },
+          "is_keras": false,
+          "model_path": "/home/z/my-project/forex_ai/memory/ml_models/EURUSD_15m/xgboost_v1.pkl",
+          "meta_path": "/home/z/my-project/forex_ai/memory/ml_models/EURUSD_15m/xgboost_v1_meta.json"
+        }
+      ],
+      "latest": "v1"
+    },
+    "GBPUSD_15m_xgboost": {
+      "pair": "GBPUSD",
+      "timeframe": "15m",
+      "model_type": "xgboost",
+      "versions": [
+        {
+          "version": "v1",
+          "saved_at": "2026-07-07T15:30:27+00:00",
+          "metrics": {
+            "accuracy": 0.96,
+            "n_samples": 500,
+            "n_features": 20,
+            "seeded": true,
+            "note": "Synthetic seed \u2014 replace with trained model after real data"
+          },
+          "is_keras": false,
+          "model_path": "/home/z/my-project/forex_ai/memory/ml_models/GBPUSD_15m/xgboost_v1.pkl",
+          "meta_path": "/home/z/my-project/forex_ai/memory/ml_models/GBPUSD_15m/xgboost_v1_meta.json"
+        }
+      ],
+      "latest": "v1"
+    },
+    "USDJPY_15m_xgboost": {
+      "pair": "USDJPY",
+      "timeframe": "15m",
+      "model_type": "xgboost",
+      "versions": [
+        {
+          "version": "v1",
+          "saved_at": "2026-07-07T15:30:27+00:00",
+          "metrics": {
+            "accuracy": 0.962,
+            "n_samples": 500,
+            "n_features": 20,
+            "seeded": true,
+            "note": "Synthetic seed \u2014 replace with trained model after real data"
+          },
+          "is_keras": false,
+          "model_path": "/home/z/my-project/forex_ai/memory/ml_models/USDJPY_15m/xgboost_v1.pkl",
+          "meta_path": "/home/z/my-project/forex_ai/memory/ml_models/USDJPY_15m/xgboost_v1_meta.json"
+        }
+      ],
+      "latest": "v1"
+    },
+    "AUDUSD_15m_xgboost": {
+      "pair": "AUDUSD",
+      "timeframe": "15m",
+      "model_type": "xgboost",
+      "versions": [
+        {
+          "version": "v1",
+          "saved_at": "2026-07-07T15:30:27+00:00",
+          "metrics": {
+            "accuracy": 0.95,
+            "n_samples": 500,
+            "n_features": 20,
+            "seeded": true,
+            "note": "Synthetic seed \u2014 replace with trained model after real data"
+          },
+          "is_keras": false,
+          "model_path": "/home/z/my-project/forex_ai/memory/ml_models/AUDUSD_15m/xgboost_v1.pkl",
+          "meta_path": "/home/z/my-project/forex_ai/memory/ml_models/AUDUSD_15m/xgboost_v1_meta.json"
+        }
+      ],
+      "latest": "v1"
+    },
+    "USDCAD_15m_xgboost": {
+      "pair": "USDCAD",
+      "timeframe": "15m",
+      "model_type": "xgboost",
+      "versions": [
+        {
+          "version": "v1",
+          "saved_at": "2026-07-07T15:30:27+00:00",
+          "metrics": {
+            "accuracy": 0.972,
+            "n_samples": 500,
+            "n_features": 20,
+            "seeded": true,
+            "note": "Synthetic seed \u2014 replace with trained model after real data"
+          },
+          "is_keras": false,
+          "model_path": "/home/z/my-project/forex_ai/memory/ml_models/USDCAD_15m/xgboost_v1.pkl",
+          "meta_path": "/home/z/my-project/forex_ai/memory/ml_models/USDCAD_15m/xgboost_v1_meta.json"
+        }
+      ],
+      "latest": "v1"
+    },
+    "XAUUSD_15m_xgboost": {
+      "pair": "XAUUSD",
+      "timeframe": "15m",
+      "model_type": "xgboost",
+      "versions": [
+        {
+          "version": "v1",
+          "saved_at": "2026-07-07T15:30:27+00:00",
+          "metrics": {
+            "accuracy": 0.972,
+            "n_samples": 500,
+            "n_features": 20,
+            "seeded": true,
+            "note": "Synthetic seed \u2014 replace with trained model after real data"
+          },
+          "is_keras": false,
+          "model_path": "/home/z/my-project/forex_ai/memory/ml_models/XAUUSD_15m/xgboost_v1.pkl",
+          "meta_path": "/home/z/my-project/forex_ai/memory/ml_models/XAUUSD_15m/xgboost_v1_meta.json"
+        }
+      ],
+      "latest": "v1"
+    }
+  }
+}

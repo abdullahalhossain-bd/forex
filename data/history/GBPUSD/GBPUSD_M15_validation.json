@@ -1,0 +1,21 @@
+{
+  "symbol": "GBPUSD",
+  "timeframe": "M15",
+  "total_rows": 100002,
+  "missing_candles": 29412,
+  "duplicates_removed": 0,
+  "weekend_gaps_filled": 0,
+  "broker_gaps_detected": 3,
+  "corrupted_rows": 0,
+  "timezone_fixed": false,
+  "data_hash": "f88bb1a172ae",
+  "start_date": "2022-06-28 15:30:00+00:00",
+  "end_date": "2026-07-08 06:30:00+00:00",
+  "duration_days": 1470.625,
+  "issues": [
+    "Missing ~29412 candles (expected ~129414)",
+    "3 potential broker gaps detected (>1.37% move)"
+  ],
+  "repairs": [],
+  "passed": false
+}

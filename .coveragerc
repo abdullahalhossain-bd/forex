@@ -1,0 +1,17 @@
+[run]
+source = risk,backtest,analysis,core,database,broker
+omit =
+    */__pycache__/*
+    */backups/*
+    */legacy/*
+    */tests/*
+    */scripts/*
+
+[report]
+show_missing = True
+precision = 1
+fail_under = 60
+skip_covered = False
+
+[html]
+directory = htmlcov

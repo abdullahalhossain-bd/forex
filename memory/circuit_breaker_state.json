@@ -1,0 +1,18 @@
+{
+  "mode": "COOLDOWN",
+  "consecutive_losses": 8,
+  "daily_loss_usd": 0.0,
+  "date": "2026-07-08",
+  "recent_results": [
+    "LOSS",
+    "LOSS",
+    "LOSS",
+    "LOSS",
+    "LOSS",
+    "LOSS",
+    "LOSS",
+    "LOSS"
+  ],
+  "pause_reason": "\ud83d\uded1 8 consecutive losses \u2014 entering cooldown",
+  "cooldown_until": "2026-07-08T09:55:09.832407"
+}
